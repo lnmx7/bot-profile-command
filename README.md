@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/bot-profile-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Bot Profile` `Avatar` `Username` `Owner Only` `Error Handling` `Bot` `Code`
 
 ## 🚀 Setup
